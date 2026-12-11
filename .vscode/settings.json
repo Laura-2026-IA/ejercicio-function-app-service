@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/9124d7a7-519c-4a27-8b0b-44f35c069ad3/resourceGroups/GrupoRecursosTutoría/providers/Microsoft.Web/sites/frontend-ia-2026",
+    "appService.deploySubpath": "frontend\\dist"
+}
